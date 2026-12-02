@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.next/
+.vercel/
+.env
+.env.*
+!.env.example
+.DS_Store
+.claude/
+*.log
+coverage/
+# Editor config is not committed by default (see SECURITY.md)
+.vscode/
+.idea/
